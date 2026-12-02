@@ -408,6 +408,17 @@ html[lang^='en'] .VPNavBarTranslations .button .text::before {
     z-index: 52;
   }
 
+  /* 语言与外观切换固定在抽屉底部 */
+  #app .VPSidebar .nav {
+    display: flex;
+    flex-direction: column;
+    min-height: 100%;
+  }
+
+  #app .VPSidebar .pf-sidebar-footer {
+    margin-top: auto;
+  }
+
   /* 导航栏吸顶，图标和标题始终在抽屉上方 */
   #app .VPNav {
     position: sticky;
